@@ -1,0 +1,68 @@
+canonical_identifier: bkk:krp/KR6d0251/G/v1
+canonical_location: https://kanripo.org/bkk/KR6d0251/G/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 始終心要義記
+  identifiers:
+    krp: KR6d0251
+    cbeta: G157n2600
+    cbeta_old_id: G157n2600
+    authorityid: CA0008687
+    json_key: G2600
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/G/G157/G157n2600.xml
+    old_id: G157n2600
+  edition:
+    short: G
+assets:
+  parts:
+  - {seq: 0, filename: KR6d0251_000-G.yaml, hash: 'sha256:fc82c70ae4155c21163fb13af5cbe06e73a298a7e424dcc11673d754237a6664'}
+  - {seq: 1, filename: KR6d0251_001-G.yaml, hash: 'sha256:e5f45c8a6734b70f88064d09fafc5fd982e54edcc98126075501e1205c52e053'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6d0251_000-G.markers.yaml, hash: 'sha256:287db62c0d2570a779057c302ed244f821d910169a6debc3e2b00318784c270e'}
+  - {seq: 1, role: markers, filename: assets/KR6d0251_001-G.markers.yaml, hash: 'sha256:d9f841c33ba190684cbaa368744dd964ce56f0a686aff4c82afbd6eaf4a18f87'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6d0251_G_001-juan-start
+    span:
+    - body
+    - 0
+    - 6323
+  label: 始終心要義記
+  type: juan
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6d0251_G_001-mulu-1
+    span:
+    - body
+    - 5
+    - 5
+  label: 序
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6d0251_G_001-mulu-2
+    span:
+    - body
+    - 339
+    - 339
+  label: 初詳釋題目
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6d0251_G_001-mulu-3
+    span:
+    - body
+    - 2088
+    - 2088
+  label: 二略釋本文
+  type: mulu
+  level: 1
+hash: sha256:ce23ebf5e32f4f7fc85b1b14d6527931953c29201f75027e20eba98cb1809752

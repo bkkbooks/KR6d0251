@@ -1,0 +1,17 @@
+canonical_identifier: bkk:krp/KR6d0251/g/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 始終心要義記
+  edition:
+    short: g
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/G/G157/G157n2600.xml
+    old_id: G157n2600
+hash: sha256:fc82c70ae4155c21163fb13af5cbe06e73a298a7e424dcc11673d754237a6664

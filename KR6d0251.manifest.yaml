@@ -1,0 +1,66 @@
+canonical_identifier: bkk:krp/KR6d0251/v1
+canonical_location: https://kanripo.org/bkk/KR6d0251/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 始終心要義記
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/G/G157/G157n2600.xml
+    old_id: G157n2600
+  edition:
+    short: bkk
+assets:
+  parts:
+  - {seq: 0, filename: KR6d0251_000.yaml, hash: 'sha256:fc82c70ae4155c21163fb13af5cbe06e73a298a7e424dcc11673d754237a6664'}
+  - {seq: 1, filename: KR6d0251_001.yaml, hash: 'sha256:3264df77e4402e73cb05026b8c50feac8f93123f7b52a8ad380aac2209a86c29'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR6d0251_001.markers.yaml, hash: 'sha256:25f1b3577c74079287aca354a54699fd280e63f606788913fa3c1002671f3665'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6d0251_G_001-juan-start
+    span:
+    - body
+    - 0
+    - 6323
+  label: 始終心要義記
+  type: juan
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6d0251_G_001-mulu-1
+    span:
+    - body
+    - 5
+    - 5
+  label: 序
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6d0251_G_001-mulu-2
+    span:
+    - body
+    - 339
+    - 339
+  label: 初詳釋題目
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6d0251_G_001-mulu-3
+    span:
+    - body
+    - 2088
+    - 2088
+  label: 二略釋本文
+  type: mulu
+  level: 1
+hash: sha256:80bea96432af272e9760417f71b79b6501e84621629943ad592ce5292802a649
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+editions:
+- short: G
